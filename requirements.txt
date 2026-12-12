@@ -1,0 +1,17 @@
+# Exoplanet Project — Python dependencies
+# Tested together on Python 3.12 (numpy 2.5.5, scipy 1.18.1, astropy 8.0.3
+# verified 2026-11-27). Versions are lower-bounded, not pinned, so pip picks
+# a prebuilt wheel for the user's Python (3.12/3.13/3.14) instead of trying
+# to build numpy 1.26.4 from source (which fails without GCC >= 8.4).
+# Install in a virtual environment:
+#     python -m venv venv
+#     source venv/bin/activate        (Windows: venv\Scripts\activate)
+#     pip install -r requirements.txt
+numpy>=2.1
+scipy>=1.14
+matplotlib>=3.8
+pandas>=2.2
+astropy>=7.0
+astroquery>=0.4.11
+reportlab>=4.0
+pillow>=10.0

@@ -1,0 +1,9 @@
+# Generated data — rebuilt by the fetch/render scripts (see README)
+data/
+output/
+interactive/textures/
+interactive/moon_textures/
+__pycache__/
+*.pyc
+*.zip
+venv/
